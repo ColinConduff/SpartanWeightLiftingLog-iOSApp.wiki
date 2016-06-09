@@ -1,4 +1,8 @@
-Welcome to the SpartanWeightLiftingLog-iOSApp wiki!
+Here are some screenshots of the Spartan Log iOS app.    
+
+Apologies for the skewed image sizes.    
+
+The user interface design is not very polished (notice the missing UITab images).  The main focus of this project was asynchronously integrating with the SpartanLog Rest API in a non UI blocking way.  
 
 <img src="https://github.com/ColinConduff/SpartanWeightLiftingLog-iOSApp/blob/master/SpartanLogScreenshots/Login1.png" height="500" width="400">
 
