@@ -1,3 +1,3 @@
 Welcome to the SpartanWeightLiftingLog-iOSApp wiki!
 
-[[https://github.com/ColinConduff/SpartanWeightLiftingLog-iOSApp/blob/master/SpartanLogScreenshots/Login1.png|alt=Login] =20x20]
+<img src="https://github.com/ColinConduff/SpartanWeightLiftingLog-iOSApp/blob/master/SpartanLogScreenshots/Login1.png" height="48" width="48">
