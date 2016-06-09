@@ -1,3 +1,3 @@
 Welcome to the SpartanWeightLiftingLog-iOSApp wiki!
 
-![Login](https://github.com/ColinConduff/SpartanWeightLiftingLog-iOSApp/tree/master/SpartanLogScreenshots/Login1.png)
+[[https://github.com/ColinConduff/SpartanWeightLiftingLog-iOSApp/blob/master/SpartanLogScreenshots/Login1.png|alt=Login]]
